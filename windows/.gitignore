@@ -1,0 +1,33 @@
+# Arquivos temporários e de compilação do Flutter (CRÍTICO)
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+build/
+
+# Configurações de IDEs
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+
+# Arquivos de log e sistema
+*.log
+.DS_Store
+
+# Plataformas específicas (Builds)
+android/app/debug/
+android/app/profile/
+android/app/release/
+android/.gradle/
+android/local.properties
+android/key.properties
+ios/.generated/
+ios/Pods/
+ios/Podfile.lock
+linux/flutter/ephemeral/
+macos/Flutter/ephemeral/
+windows/flutter/ephemeral/
